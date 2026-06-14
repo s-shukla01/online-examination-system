@@ -1,0 +1,16 @@
+{
+  "name": "online-examination-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Powered Online Examination System built with React, TypeScript, Node.js, Express, Tailwind CSS, MongoDB, and Gemini AI.",
+  "scripts": {
+    "dev": "npm run dev -w server & npm run dev -w client",
+    "build": "npm run build -w server && npm run build -w client",
+    "test": "npm run test -w server",
+    "lint": "npm run lint -w client"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ]
+}
